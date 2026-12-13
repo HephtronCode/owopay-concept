@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign up — OwóPay (concept)</title>
+<meta name="description" content="OwóPay sign-up — sample flow for a fictional Nigerian payment concept." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D9A05B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='bold' text-anchor='middle' fill='%23171108'%3E%E2%82%A6%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Public+Sans:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"></div>
+
+<div class="auth-shell">
+
+  <aside class="auth-brand">
+    <a class="logo" href="index.html">
+      <span class="logo-mark" aria-hidden="true">₦</span>
+      OwóPay
+      <span class="logo-badge">concept</span>
+    </a>
+    <div>
+      <p class="auth-quote">One API for cards, transfers, <em>USSD and POS</em> — with reconciliation built in.</p>
+      <div class="auth-brand-foot" style="margin-top:18px">Set up in an afternoon. Reconcile in minutes.</div>
+    </div>
+    <div class="auth-brand-foot">Fictional concept — no real accounts exist.</div>
+  </aside>
+
+  <main class="auth-form-wrap">
+    <form class="auth-form" id="signupForm" novalidate>
+      <h2>Create your account</h2>
+      <p class="lead">Start free. Sample flow — nothing is stored or sent.</p>
+
+      <div class="demo-banner">🎭 <span>Demo: this form does not create anything. Any well-formed input works.</span></div>
+
+      <div class="field-row">
+        <div class="field" id="fCompany">
+          <label for="company">Business name</label>
+          <input type="text" id="company" name="company" placeholder="Balogun Foods Ltd" />
+          <div class="msg">Enter your business name.</div>
+        </div>
+        <div class="field" id="fPhone">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="+234 800 000 0000" />
+          <div class="msg">Enter a valid phone number.</div>
+        </div>
+      </div>
+
+      <div class="field" id="fEmail">
+        <label for="email">Work email</label>
+        <input type="email" id="email" name="email" placeholder="you@business.example" autocomplete="email" />
+        <div class="msg">Enter a valid email address.</div>
+      </div>
+
+      <div class="field-row">
+        <div class="field" id="fPass">
+          <label for="password">Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="new-password" />
+            <button type="button" class="pw-toggle" data-toggle-pw>SHOW</button>
+          </div>
+          <div class="msg">Password must be at least 8 characters.</div>
+        </div>
+        <div class="field" id="fPass2">
+          <label for="password2">Confirm password</label>
+          <div class="pw-wrap">
+            <input type="password" id="password2" name="password2" placeholder="••••••••" autocomplete="new-password" />
+            <button type="button" class="pw-toggle" data-toggle-pw>SHOW</button>
+          </div>
+          <div class="msg">Passwords do not match.</div>
+        </div>
+      </div>
+
+      <div class="form-meta" style="margin-top:2px">
+        <label><input type="checkbox" id="terms" /> I agree to the (fictional) Terms</label>
+      </div>
+
+      <button class="cta btn-full" type="submit" id="signupBtn">Create account</button>
+      <div class="success-box" id="signupSuccess">✅ Account created (sample). Redirecting to Get started…</div>
+
+      <p class="auth-alt">Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+  </main>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

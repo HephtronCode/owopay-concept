@@ -8,10 +8,11 @@ customer logos, and testimonials are invented for portfolio purposes.
 
 ## What it is
 
-A single-page marketing site for a fictional payment platform ("one API for cards,
+An eight-page marketing site for a fictional payment platform ("one API for cards,
 bank transfers, USSD and POS — with reconciliation built in"). The design system is
 a dark editorial "copper-on-ink" look: Fraunces serif display, Public Sans body,
-IBM Plex Mono data labels, and one orchestrated hero moment (the live Naira ledger).
+IBM Plex Mono data labels, and one orchestrated hero moment per page (the live
+Naira ledger on the home page).
 
 ## Stack
 
@@ -41,11 +42,21 @@ python3 -m http.server 8000
 
 ```
 .
-├── index.html          # the entire page
+├── index.html          # home — hero, stats, quick look, link cards
+├── product.html        # deep-dive: rails table, reconciliation, reporting, compliance, comparison
+├── get-started.html    # 3-step onboarding + code tabs (cURL/Node/Python) + sample key generator
+├── login.html          # split-layout auth (client-side validation, demo flow)
+├── signup.html         # account creation (same auth system)
+├── pricing.html        # plans + feature comparison + pricing FAQ
+├── faq.html            # grouped FAQ
+├── about.html          # concept statement, fictional team, contact form
 ├── css/
-│   └── styles.css      # design tokens + layout + responsive + reduced motion
+│   ├── styles.css      # design tokens + layout + responsive + reduced motion
+│   └── pages.css       # multi-page components (auth, tables, code cards, etc.)
 ├── js/
-│   └── main.js         # vanilla JS behaviors (no dependencies)
+│   ├── main.js         # shared behaviors (nav, reveals, counters, toggle)
+│   ├── auth.js         # login/signup/contact form validation
+│   └── product.js      # code tabs, copy button, sample key generator
 ├── assets/             # screenshots / og image
 ├── LICENSE
 └── README.md

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Get started — OwóPay (concept)</title>
+<meta name="description" content="OwóPay onboarding: create an account, get API keys, make your first request. Fictional Nigerian payment concept." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D9A05B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='bold' text-anchor='middle' fill='%23171108'%3E%E2%82%A6%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Public+Sans:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="OwóPay home">
+      <span class="logo-mark" aria-hidden="true">₦</span>
+      OwóPay
+      <span class="logo-badge">concept</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="product.html">Product</a>
+      <a href="get-started.html" class="active">Get started</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="cta ghost" href="login.html">Log in</a>
+      <a class="cta" href="signup.html">Sign up</a>
+      <button class="nav-burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="product.html">Product</a>
+    <a href="get-started.html" class="active">Get started</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="faq.html">FAQ</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Log in</a>
+    <a href="signup.html" style="margin-top:10px" class="cta">Sign up</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow reveal">Get started</p>
+    <h1 class="reveal">From zero to your first Naira, in three steps.</h1>
+    <p class="lead reveal">Everything below is a sample flow. No real account, keys, or charges — just the shape of the product.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+
+    <div class="stepper reveal" aria-label="Steps">
+      <span class="step-dot active">1</span>
+      <span class="step-line"></span>
+      <span class="step-dot">2</span>
+      <span class="step-line"></span>
+      <span class="step-dot">3</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="b-card wide reveal" style="margin-bottom:18px">
+      <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM19 8v6M22 11h-6"/></svg></div>
+      <h3>1 · Create your account</h3>
+      <p>Sign up with your business details. Directors are verified via BVN and CAC records — the flow is mocked here for the demo.</p>
+      <div class="b-foot" style="margin-top:18px">
+        <a class="cta" href="signup.html">Open sign-up (sample)</a>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="b-card wide reveal" style="margin-bottom:18px">
+      <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4zM9 12l2 2 4-4"/></svg></div>
+      <h3>2 · Grab your API keys</h3>
+      <p>Keys are issued instantly and scoped per environment. The button below generates a <em>sample</em> live key — it is fake and never usable.</p>
+      <div class="key-gen">
+        <span class="key-value" id="keyValue">sk_live_…………</span>
+        <button class="cta ghost" id="genKey" type="button" style="padding:9px 16px;font-size:14px">Generate sample key</button>
+      </div>
+      <div class="key-note" id="keyNote">Demo only — generated on this device, nothing is sent anywhere.</div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="b-card wide reveal">
+      <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v14H4zM4 10h16M8 4v4M16 4v4"/></svg></div>
+      <h3>3 · Make your first request</h3>
+      <p>Charge a card, trigger a transfer, or collect via USSD with the same endpoint. Here's the sample body:</p>
+      <div class="code-card" style="margin-top:22px">
+        <div class="code-tabs" role="tablist" aria-label="Code examples">
+          <button class="code-tab active" data-lang="curl" role="tab">cURL</button>
+          <button class="code-tab" data-lang="node" role="tab">Node</button>
+          <button class="code-tab" data-lang="python" role="tab">Python</button>
+        </div>
+        <div class="code-body">
+          <button class="copy-btn" id="copyCode" type="button">Copy</button>
+          <pre id="codePre"><code id="codeContent">curl -X POST https://api.owopay.example/v1/payments \
+  -H "Authorization: Bearer sk_live_…" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "amount": 184500,
+    "currency": "NGN",
+    "rail": "card",
+    "reference": "pl_7f3k9d2",
+    "customer": { "email": "ada@balogunfoods.example" }
+  }'</code></pre>
+        </div>
+      </div>
+      <div class="key-note">Sample code — `api.owopay.example` is fictional and does not resolve.</div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo-mark" aria-hidden="true">₦</span>
+          OwóPay
+        </a>
+        <p class="tagline">Payment infrastructure and reconciliation for Nigerian business. A fictional concept case study.</p>
+      </div>
+      <div class="f-col">
+        <h5>Product</h5>
+        <a href="product.html">Payments</a>
+        <a href="product.html#reconciliation">Reconciliation</a>
+        <a href="product.html#reporting">Payouts</a>
+        <a href="product.html#rails">USSD + POS</a>
+        <a href="get-started.html">API reference</a>
+      </div>
+      <div class="f-col">
+        <h5>Resources</h5>
+        <a href="get-started.html">Get started</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="f-col">
+        <h5>Account</h5>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="faq.html">Support</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 OwóPay — fictional concept. Built with vanilla HTML, CSS &amp; JavaScript.</span>
+      <span>Frontend portfolio case study by Olly Bay.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/product.js"></script>
+</body>
+</html>

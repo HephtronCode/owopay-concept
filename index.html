@@ -5,49 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>OwóPay — The ledger your Naira runs on (concept)</title>
 <meta name="description" content="OwóPay is a fictional Nigerian payment-service concept: one API for cards, bank transfers, USSD, POS and FX — with reconciliation built in. Case study by Olly Bay." />
-<!-- favicon (inline SVG) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D9A05B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='bold' text-anchor='middle' fill='%23171108'%3E%E2%82%A6%3C/text%3E%3C/svg%3E" />
-<!-- Open Graph -->
 <meta property="og:title" content="OwóPay — The ledger your Naira runs on (concept)" />
 <meta property="og:description" content="Fictional Nigerian payment-service concept — vanilla HTML/CSS/JS case study." />
 <meta property="og:type" content="website" />
-<!-- Fonts (Google Fonts CDN allowed per spec) -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Public+Sans:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/pages.css" />
 </head>
 <body>
 
-<!-- background -->
 <div class="aurora" aria-hidden="true"></div>
 
 <!-- ================= NAV ================= -->
 <header class="nav">
   <div class="container nav-inner">
-    <a class="logo" href="#top" aria-label="OwóPay home">
+    <a class="logo" href="index.html" aria-label="OwóPay home">
       <span class="logo-mark" aria-hidden="true">₦</span>
       OwóPay
       <span class="logo-badge">concept</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#product">Product</a>
-      <a href="#workflow">How it works</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
+      <a href="product.html">Product</a>
+      <a href="get-started.html">Get started</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="about.html">About</a>
     </nav>
     <div class="nav-cta">
-      <a class="cta ghost" href="#faq">Sign in</a>
-      <a class="cta" href="#pricing">Get started</a>
+      <a class="cta ghost" href="login.html">Log in</a>
+      <a class="cta" href="signup.html">Sign up</a>
       <button class="nav-burger" id="burger" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu">☰</button>
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#product">Product</a>
-    <a href="#workflow">How it works</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#faq">FAQ</a>
-    <a href="#pricing" style="margin-top:10px" class="cta">Get started</a>
+    <a href="product.html">Product</a>
+    <a href="get-started.html">Get started</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="faq.html">FAQ</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Log in</a>
+    <a href="signup.html" style="margin-top:10px" class="cta">Sign up</a>
   </div>
 </header>
 
@@ -61,8 +61,8 @@
       </h1>
       <p class="hero-sub reveal">OwóPay is one API for cards, bank transfers, USSD and POS — so your finance team stops stitching systems together and starts shipping.</p>
       <div class="hero-actions reveal">
-        <a class="cta" href="#pricing">Start with ₦0</a>
-        <a class="cta ghost" href="#product">See how it works</a>
+        <a class="cta" href="signup.html">Start with ₦0</a>
+        <a class="cta ghost" href="product.html">See how it works</a>
       </div>
       <div class="hero-meta reveal">
         <span class="dot"></span>
@@ -140,10 +140,10 @@
   </div>
 </section>
 
-<!-- ================= PRODUCT / BENTO ================= -->
+<!-- ================= QUICK LOOK ================= -->
 <section class="section" id="product" style="padding-top:0">
   <div class="container">
-    <p class="eyebrow reveal">Product</p>
+    <p class="eyebrow reveal">Quick look</p>
     <h2 class="h2 reveal" style="margin:12px 0 16px">Everything money touches, in one place.</h2>
     <p class="lead reveal" style="margin-bottom:44px">OwóPay replaces the patchwork of processors, payout rails, and spreadsheet reconciliation with one ledger that is the source of truth — built for how payments actually move in Nigeria.</p>
 
@@ -151,179 +151,78 @@
       <div class="b-card reveal">
         <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16v12H4zM4 10h16M9 10v8"/></svg></div>
         <h3>One API, every rail</h3>
-        <p>Charge cards, initiate bank transfers, collect via USSD, and run POS settlements with a single request shape. Same creds across every bank you serve.</p>
-        <div class="b-foot">POST /v1/payments · idempotent by default</div>
+        <p>Charge cards, initiate bank transfers, collect via USSD, and run POS settlements with a single request shape.</p>
+        <div class="b-foot">POST /v1/payments · idempotent</div>
       </div>
-
       <div class="b-card reveal">
         <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v14H4zM4 9h16M9 5v4M15 5v4M9 13h6M9 17h4"/></svg></div>
         <h3>Reconciliation that runs itself</h3>
-        <p>Every transaction is matched against NIBSS statements, processor reports, and fee tables as it lands. Exceptions surface in a queue, not a spreadsheet.</p>
+        <p>Every transaction is matched against statements, processor reports, and fee tables as it lands.</p>
         <div class="b-foot">auto-match rate · 96% on day one</div>
       </div>
-
-      <div class="b-card wide reveal">
-        <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v14H4zM4 10h16M8 4v4M16 4v4"/></svg></div>
-        <h3>See the money move, in real time</h3>
-        <p>From checkout (or USSD dial) to settlement, every hop is visible. This is a sample workflow — a real integration shows your own live events.</p>
-        <div class="mock-terminal">
-          <div class="mock-tbar"><span></span><span></span><span></span></div>
-          <div class="mock-body">
-            <span class="cmt"># events stream · sample</span><br>
-            <span class="k">event:</span> <span class="v">payment.completed</span><br>
-            <span class="k">ref:</span> <span class="v">pl_7f3k9d2</span> · <span class="k">amount:</span> <span class="v">₦184,500</span><br>
-            <span class="k">route:</span> <span class="v">card → pool → payout</span><br>
-            <span class="k">status:</span> <span class="v" style="color:var(--teal)">settled</span> · <span class="k">matched:</span> <span class="v">true</span><br>
-            <span class="cmt"># reconciliation run 212: 1,284 matched, 3 exceptions, 0 unreconciled</span>
-          </div>
-        </div>
-      </div>
-
       <div class="b-card reveal">
         <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div>
         <h3>Finance-grade reporting</h3>
-        <p>Daily ledgers, fee breakdowns, and cash-flow views that reconcile to the kobo — exported wherever your accountant lives.</p>
+        <p>Daily ledgers, fee breakdowns, and cash-flow views that reconcile to the kobo.</p>
         <div class="b-foot">GL exports · CSV / XLSX / API</div>
       </div>
-
       <div class="b-card reveal">
-        <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M3 12h18M5 5l14 14M19 5 5 19"/></svg></div>
-        <h3>Controls you can actually defend</h3>
-        <p>Role-based approvals, spend limits, and dual sign-off on payouts. Every action is written to an immutable audit trail.</p>
-        <div class="b-foot">SOC 2 Type II · PCI DSS Level 1</div>
-      </div>
-
-      <div class="b-card tall reveal">
-        <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
-        <h3>Move teams, not money</h3>
-        <p>Bulk payouts — salaries, agent commissions, supplier runs — with per-recipient controls and an approval queue built in.</p>
-        <div class="b-foot">10k transfers in one call</div>
-      </div>
-
-      <div class="b-card tall reveal">
         <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3zM9 12l2 2 4-4"/></svg></div>
         <h3>Built for Nigerian compliance</h3>
-        <p>BVN/KYC onboarding, transaction-monitoring hooks, and data residency built in. Talk to a licensed payment bank or CBN-licensed partner.</p>
-        <div class="b-foot">BVN + KYC + transaction monitoring</div>
-      </div>
-
-      <div class="b-card tall reveal">
-        <div class="b-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM12 6v6l4 2"/></svg></div>
-        <h3>Wake up to clean books</h3>
-        <p>Nightly sweeps, fee accruals, and zero-balance checks run while you sleep — Lagos time.</p>
-        <div class="b-foot">daily digest at 06:00 WAT</div>
+        <p>BVN/KYC onboarding, transaction-monitoring hooks, through CBN-licensed payment partners.</p>
+        <div class="b-foot">BVN + KYC + monitoring</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= WORKFLOW ================= -->
-<section class="section" id="workflow" style="padding-top:0">
+<!-- ================= LINK CARDS ================= -->
+<section class="section" style="padding-top:0">
   <div class="container">
-    <p class="eyebrow reveal">How it works</p>
-    <h2 class="h2 reveal" style="margin:12px 0 44px">From checkout to clean books, in four moves.</h2>
-    <div class="steps">
-      <div class="step reveal"><h4>Collect</h4><p>Accept cards, bank transfers, USSD, and POS with one API call and a hosted or headless checkout.</p></div>
-      <div class="step reveal"><h4>Route</h4><p>Intelligent routing picks the fastest, cheapest processor for each transaction — automatically.</p></div>
-      <div class="step reveal"><h4>Settle</h4><p>Payouts land on schedule, in Naira, with fees and VAT itemised upfront.</p></div>
-      <div class="step reveal"><h4>Reconcile</h4><p>Every kobo is matched against statements and fees, with exceptions queued for review.</p></div>
+    <h2 class="h2 reveal" style="margin-bottom:36px">Go deeper.</h2>
+    <div class="link-grid">
+      <a class="link-card reveal" href="product.html">
+        <h3>The full product</h3>
+        <p>Rails, reconciliation flow, reporting, compliance, and an honest comparison.</p>
+        <span class="go">Explore →</span>
+      </a>
+      <a class="link-card reveal" href="get-started.html">
+        <h3>Get started</h3>
+        <p>Three steps, code samples in cURL / Node / Python, and a sample key generator.</p>
+        <span class="go">Open guide →</span>
+      </a>
+      <a class="link-card reveal" href="pricing.html">
+        <h3>Pricing</h3>
+        <p>Starter, Growth, Enterprise — with a full feature comparison table.</p>
+        <span class="go">Compare plans →</span>
+      </a>
+      <a class="link-card reveal" href="faq.html">
+        <h3>FAQ</h3>
+        <p>Payments, compliance, settlement, and support — organized answers.</p>
+        <span class="go">Read FAQ →</span>
+      </a>
+      <a class="link-card reveal" href="about.html">
+        <h3>About the concept</h3>
+        <p>Why this fictional product exists, the team behind it, and how it's built.</p>
+        <span class="go">Learn more →</span>
+      </a>
+      <a class="link-card reveal" href="signup.html">
+        <h3>See the auth flow</h3>
+        <p>Sample login and sign-up pages with client-side validation.</p>
+        <span class="go">Try it →</span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ================= PAPER / TESTIMONIAL + PRICING + FAQ ================= -->
+<!-- ================= PAPER / TESTIMONIAL ================= -->
 <div class="paper">
   <div class="container">
-
     <div style="text-align:center">
       <p class="eyebrow reveal">From the field</p>
       <p class="quote reveal">“We stopped spending two days a month reconciling our POS agents. It's two minutes now — and our accountant trusts it more than she trusted us.”</p>
       <div class="quote-by reveal"><strong>Adaeze Okafor</strong> · Finance Lead, Balogun Foods Ltd (Lagos)</div>
     </div>
-
-    <div style="margin-top:clamp(48px,6vw,80px)">
-      <p class="eyebrow reveal" style="text-align:center">Pricing</p>
-      <h2 class="h2 reveal" style="text-align:center;margin:12px 0 8px">Simple, honest pricing.</h2>
-      <p class="lead reveal" style="text-align:center;margin-inline:auto">Start free, scale when you're ready. No setup fees, no hidden percentages.</p>
-
-      <div class="toggle reveal">
-        <span>Monthly</span>
-        <button id="billingToggle" aria-label="Toggle annual billing"></button>
-        <span>Annual <span class="save">2 months free</span></span>
-      </div>
-
-      <div class="pricing">
-        <div class="plan reveal">
-          <div class="p-name">Starter</div>
-          <div class="p-desc">For new products validating payments.</div>
-          <div class="p-price"><span class="amt" data-monthly="₦0" data-annual="₦0">₦0</span><span class="per">/month</span></div>
-          <ul>
-            <li>Up to ₦500k processed per month</li>
-            <li>Cards + bank transfers</li>
-            <li>Test mode &amp; sandbox</li>
-            <li>Email support</li>
-          </ul>
-          <a class="cta ghost" href="#faq">Start free</a>
-        </div>
-
-        <div class="plan pop reveal">
-          <div class="p-name">Growth</div>
-          <div class="p-desc">For teams shipping real volume.</div>
-          <div class="p-price"><span class="amt" data-monthly="₦45,000" data-annual="₦37,500">₦45,000</span><span class="per">/month</span></div>
-          <ul>
-            <li>Up to ₦50M processed per month</li>
-            <li>Everything in Starter</li>
-            <li>Auto-reconciliation &amp; exception queue</li>
-            <li>Payouts + USSD + POS rails</li>
-            <li>Priority support</li>
-          </ul>
-          <a class="cta" href="#faq">Start 14-day trial</a>
-        </div>
-
-        <div class="plan reveal">
-          <div class="p-name">Enterprise</div>
-          <div class="p-desc">For high-volume, multi-state operations.</div>
-          <div class="p-price"><span class="amt">Custom</span></div>
-          <ul>
-            <li>Unlimited volume</li>
-            <li>Everything in Growth</li>
-            <li>Dedicated success engineer</li>
-            <li>Custom settlement schedules</li>
-            <li>Contractual SLAs</li>
-          </ul>
-          <a class="cta ghost" href="#faq">Talk to us</a>
-        </div>
-      </div>
-      <p class="pricing-note">Processing: from 1.5% + ₦100 per card transaction; transfers ₦10–₦50. Sample figures for a fictional concept — not a real offer.</p>
-    </div>
-
-    <div id="faq">
-      <h2 class="h2 reveal" style="text-align:center;margin:clamp(56px,7vw,88px) 0 8px">Questions, answered.</h2>
-      <p class="lead reveal" style="text-align:center;margin-inline:auto">If your question isn't here, write to hello@owopay.example.</p>
-      <div class="faq">
-        <details class="reveal">
-          <summary>How is OwóPay different from a payment gateway?</summary>
-          <div class="a">A gateway moves money. OwóPay also keeps the books: every transaction is dated, matched, fee-attributed, and exportable. You get the rails and the reconciliation in one product.</div>
-        </details>
-        <details class="reveal">
-          <summary>Which payment methods do you support?</summary>
-          <div class="a">Cards (Verve, Visa, Mastercard), bank transfers and direct debit, USSD collection, and POS/agent settlement. New rails land behind the same single API.</div>
-        </details>
-        <details class="reveal">
-          <summary>How long does settlement take?</summary>
-          <div class="a">Card settlements are typically T+1 (next business day); transfers settle within minutes to hours depending on the receiving bank. Enterprise accounts can negotiate custom schedules.</div>
-        </details>
-        <details class="reveal">
-          <summary>What about BVN and KYC?</summary>
-          <div class="a">Business onboarding verifies directors via BVN and CAC records, with tiered KYC for payments. Your customers never share BVN details with you — we handle verification behind the scenes.</div>
-        </details>
-        <details class="reveal">
-          <summary>What does “auto-reconciliation” actually do?</summary>
-          <div class="a">OwóPay matches each transaction against bank statements, processor reports, and fee tables as they arrive. Unmatched items land in an exception queue with suggested matches, so your team reviews edge cases instead of doing data entry.</div>
-        </details>
-      </div>
-    </div>
-
   </div>
 </div>
 
@@ -333,8 +232,8 @@
     <h2 class="h2 reveal">Make your money movement boring.</h2>
     <p class="lead reveal">Set up in an afternoon. Reconcile in minutes. Grow without the bookkeeping tax.</p>
     <div class="hero-actions reveal">
-      <a class="cta" href="#pricing">Start with ₦0</a>
-      <a class="cta ghost" href="#workflow">Read how it works</a>
+      <a class="cta" href="signup.html">Start with ₦0</a>
+      <a class="cta ghost" href="product.html">Read how it works</a>
     </div>
   </div>
 </section>
@@ -344,7 +243,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="logo" href="#top">
+        <a class="logo" href="index.html">
           <span class="logo-mark" aria-hidden="true">₦</span>
           OwóPay
         </a>
@@ -352,25 +251,24 @@
       </div>
       <div class="f-col">
         <h5>Product</h5>
-        <a href="#product">Payments</a>
-        <a href="#product">Reconciliation</a>
-        <a href="#product">Payouts</a>
-        <a href="#product">USSD + POS</a>
-        <a href="#product">API reference</a>
+        <a href="product.html">Payments</a>
+        <a href="product.html#reconciliation">Reconciliation</a>
+        <a href="product.html#reporting">Payouts</a>
+        <a href="product.html#rails">USSD + POS</a>
+        <a href="get-started.html">API reference</a>
       </div>
       <div class="f-col">
-        <h5>Company</h5>
-        <a href="#faq">About</a>
-        <a href="#faq">Careers</a>
-        <a href="#faq">Press</a>
-        <a href="#faq">Contact</a>
+        <h5>Resources</h5>
+        <a href="get-started.html">Get started</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
       </div>
       <div class="f-col">
-        <h5>Legal</h5>
-        <a href="#faq">Terms of service</a>
-        <a href="#faq">Privacy</a>
-        <a href="#faq">Security</a>
-        <a href="#faq">Compliance</a>
+        <h5>Account</h5>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+        <a href="faq.html">Support</a>
       </div>
     </div>
     <div class="footer-bottom">
