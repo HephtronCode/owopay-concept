@@ -1,0 +1,15 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# logs
+*.log
+npm-debug.log*
+
+# environment / secrets (none expected here, but stay clean)
+.env
+.env.*
