@@ -22,6 +22,9 @@ Naira ledger on the home page).
 - **Vanilla JavaScript** — zero dependencies: IntersectionObserver scroll reveals,
   animated counters, monthly/annual pricing toggle, mobile nav, smooth anchors
 - **Google Fonts** — Fraunces, Public Sans, IBM Plex Mono (CDN)
+- **Photography** — original images generated with Cloudflare Workers AI (FLUX)
+  for this concept (team portraits, market scenes, still life). AI-generated per
+  the fictional brief.
 
 No frameworks. No build step. No package.json. Open `index.html` and it runs.
 

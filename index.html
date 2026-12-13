@@ -9,6 +9,7 @@
 <meta property="og:title" content="OwóPay — The ledger your Naira runs on (concept)" />
 <meta property="og:description" content="Fictional Nigerian payment-service concept — vanilla HTML/CSS/JS case study." />
 <meta property="og:type" content="website" />
+<meta property="og:image" content="assets/img/og-card.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Public+Sans:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -130,6 +131,30 @@
   </div>
 </div>
 
+<!-- ================= PHOTO STRIP ================= -->
+<section class="section" style="padding-top:clamp(40px,5vw,64px)">
+  <div class="container">
+    <div class="sec-head reveal">
+      <p class="eyebrow">In the wild</p>
+      <h2 class="h2">Built for how Nigeria pays.</h2>
+    </div>
+    <div class="photo-strip">
+      <figure class="photo-card reveal">
+        <img src="assets/img/market-pos.jpg" alt="A market agent in Lagos holding a payment terminal at dusk" loading="lazy" width="512" height="512" />
+        <figcaption><span>POS / agent</span>Market agents, settled in minutes.</figcaption>
+      </figure>
+      <figure class="photo-card reveal">
+        <img src="assets/img/ussd-phone.jpg" alt="A phone showing a USSD payment shortcode in a dark room" loading="lazy" width="512" height="512" />
+        <figcaption><span>USSD</span>Collect from customers with or without data.</figcaption>
+      </figure>
+      <figure class="photo-card reveal">
+        <img src="assets/img/card-terminal.jpg" alt="A bank card tapped on a sleek payment terminal" loading="lazy" width="512" height="512" />
+        <figcaption><span>Cards</span>One API for every rail.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ================= STATS ================= -->
 <section class="section" aria-label="Platform metrics">
   <div class="container stats-grid">
@@ -219,6 +244,7 @@
 <div class="paper">
   <div class="container">
     <div style="text-align:center">
+      <img class="quote-avatar reveal" src="assets/img/team-adaeze.jpg" alt="Adaeze Okafor — fictional finance lead" loading="lazy" width="60" height="60" />
       <p class="eyebrow reveal">From the field</p>
       <p class="quote reveal">“We stopped spending two days a month reconciling our POS agents. It's two minutes now — and our accountant trusts it more than she trusted us.”</p>
       <div class="quote-by reveal"><strong>Adaeze Okafor</strong> · Finance Lead, Balogun Foods Ltd (Lagos)</div>
@@ -227,7 +253,7 @@
 </div>
 
 <!-- ================= CTA BAND ================= -->
-<section class="cta-band">
+<section class="cta-band has-bg">
   <div class="container">
     <h2 class="h2 reveal">Make your money movement boring.</h2>
     <p class="lead reveal">Set up in an afternoon. Reconcile in minutes. Grow without the bookkeeping tax.</p>
